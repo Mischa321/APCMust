@@ -1,5 +1,5 @@
 # APCMust
-APCMust is a powertoolset for APC mini mk1 (mk2 experimental)
+APCMust is a powertoolset for APC mini mk1/mk2 (mk2 V1.0 experimental)
 
 This project is fully vibe-coded.
 I hope that despite that, it can help someone even if it's only one person.
